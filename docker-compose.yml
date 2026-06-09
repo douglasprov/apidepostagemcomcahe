@@ -1,0 +1,9 @@
+# Sobe apenas o Redis para o cache. A API roda localmente via `npm run dev`.
+# Uso:  docker compose up -d
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: gazette-redis
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
